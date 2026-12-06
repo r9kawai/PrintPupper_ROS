@@ -2,18 +2,33 @@
 <robot name="quadruped"
     xmlns:xacro="http://www.ros.org/wiki/xacro">
 
+    <!-- ***** BODY ***** -->
     <link name="base_link">
-		<visual>
+		<visual name="pp_vm_body">
 			<geometry>
 				<mesh filename="package://pp_champ_urdf_config/meshes/pp_vm_body.stl" scale="0.001 0.001 0.001"/>
 			</geometry>
 			<material name="gray">
-				<color rgba="0.7 0.7 0.7 0.7"/>
+				<color rgba="0.5 0.5 0.5 1.0"/>
 			</material>
 		</visual>
+		<!-- <visual name="pp_vm_bodycollision">
+			<geometry>
+				<mesh filename="package://pp_champ_urdf_config/meshes/pp_vm_bodycollision.stl" scale="0.001 0.001 0.001"/>
+			</geometry>
+			<material name="green">
+				<color rgba="0.0 1.0 0.0 0.5"/>
+			</material>
+		</visual> -->
+        <collision>
+			<geometry>
+				<mesh filename="package://pp_champ_urdf_config/meshes/pp_vm_bodycollision.stl" scale="0.001 0.001 0.001"/>
+			</geometry>
+        </collision>
 	</link>
 
 
+    <!-- ***** Front Left ***** -->
     <link name="lf_hip_debug_link"/>
     <link name="lf_hip_link">
 		<visual>
@@ -45,9 +60,24 @@
 			</material>
 		</visual>
 	</link>
-    <link name="lf_foot_link"/>
+    <link name="lf_foot_link">
+		<visual>
+			<geometry>
+				<mesh filename="package://pp_champ_urdf_config/meshes/pp_vm_footcollision.stl" scale="0.001 0.001 0.001"/>
+			</geometry>
+			<material name="green">
+				<color rgba="0.0 1.0 0.0 0.5"/>
+			</material>
+		</visual>
+        <collision>
+			<geometry>
+				<mesh filename="package://pp_champ_urdf_config/meshes/pp_vm_footcollision.stl" scale="0.001 0.001 0.001"/>
+			</geometry>
+        </collision>
+	</link>
 
 
+    <!-- ***** Front Right ***** -->
     <link name="rf_hip_debug_link"/>
     <link name="rf_hip_link">
 		<visual>
@@ -79,9 +109,24 @@
 			</material>
 		</visual>
 	</link>
-    <link name="rf_foot_link"/>
+    <link name="rf_foot_link">
+		<visual>
+			<geometry>
+				<mesh filename="package://pp_champ_urdf_config/meshes/pp_vm_footcollision.stl" scale="0.001 0.001 0.001"/>
+			</geometry>
+			<material name="green">
+				<color rgba="0.0 1.0 0.0 0.5"/>
+			</material>
+		</visual>
+        <collision>
+			<geometry>
+				<mesh filename="package://pp_champ_urdf_config/meshes/pp_vm_footcollision.stl" scale="0.001 0.001 0.001"/>
+			</geometry>
+        </collision>
+	</link>
 
 
+    <!-- ***** Back Left ***** -->
     <link name="lh_hip_debug_link"/>
     <link name="lh_hip_link">
 		<visual>
@@ -113,9 +158,24 @@
 			</material>
 		</visual>
 	</link>
-    <link name="lh_foot_link"/>
+    <link name="lh_foot_link">
+		<visual>
+			<geometry>
+				<mesh filename="package://pp_champ_urdf_config/meshes/pp_vm_footcollision.stl" scale="0.001 0.001 0.001"/>
+			</geometry>
+			<material name="green">
+				<color rgba="0.0 1.0 0.0 0.5"/>
+			</material>
+		</visual>
+        <collision>
+			<geometry>
+				<mesh filename="package://pp_champ_urdf_config/meshes/pp_vm_footcollision.stl" scale="0.001 0.001 0.001"/>
+			</geometry>
+        </collision>
+	</link>
 
 
+    <!-- ***** Back Right ***** -->
     <link name="rh_hip_debug_link"/>
     <link name="rh_hip_link">
 		<visual>
@@ -147,7 +207,22 @@
 			</material>
 		</visual>
 	</link>
-    <link name="rh_foot_link"/>
+    <link name="rh_foot_link">
+		<visual>
+			<geometry>
+				<mesh filename="package://pp_champ_urdf_config/meshes/pp_vm_footcollision.stl" scale="0.001 0.001 0.001"/>
+			</geometry>
+			<material name="green">
+				<color rgba="0.0 1.0 0.0 0.5"/>
+			</material>
+		</visual>
+        <collision>
+			<geometry>
+				<mesh filename="package://pp_champ_urdf_config/meshes/pp_vm_footcollision.stl" scale="0.001 0.001 0.001"/>
+			</geometry>
+        </collision>
+	</link>
+
 
 
     <joint name="lf_debug_joint" type="fixed">
