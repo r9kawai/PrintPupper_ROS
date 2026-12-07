@@ -25,11 +25,15 @@
 				<mesh filename="package://pp_champ_urdf_config/meshes/pp_vm_bodycollision.stl" scale="0.001 0.001 0.001"/>
 			</geometry>
         </collision>
+        <!-- Body inertial -->
+        <inertial>
+            <origin xyz="-0.002 0 -0.015" rpy="0 0 0"/>
+            <mass value="0.84"/>
+            <inertia ixx="1.526000e-3" ixy="0" ixz="0" iyy="5.831000e-3" iyz="0" izz="6.671000e-3"/>
+        </inertial>
 	</link>
 
-
     <!-- ***** Front Left ***** -->
-    <link name="lf_hip_debug_link"/>
     <link name="lf_hip_link">
 		<visual>
 			<geometry>
@@ -39,6 +43,12 @@
 				<color rgba="1.0 0.7 0.7 0.7"/>
 			</material>
 		</visual>
+        <!-- Hip L inertial -->
+        <inertial>
+            <origin xyz="0.008 0.009 -0.012" rpy="0 0 0"/>
+            <mass value="0.19"/>
+            <inertia ixx="1.030117e-4" ixy="0" ixz="0" iyy="1.254792e-4" iyz="0" izz="1.326992e-4"/>
+        </inertial>
 	</link>
     <link name="lf_upper_leg_link">
 		<visual>
@@ -49,6 +59,12 @@
 				<color rgba="1.0 1.0 0.7 0.7"/>
 			</material>
 		</visual>
+        <!-- Upperleg LR inertial -->
+        <inertial>
+            <origin xyz="0 0 -0.052" rpy="0 0 0"/>
+            <mass value="0.035"/>
+            <inertia ixx="4.952792e-5" ixy="0" ixz="0" iyy="5.111458e-5" iyz="0" izz="2.059167e-6"/>
+        </inertial>
 	</link>
     <link name="lf_lower_leg_link">
 		<visual>
@@ -59,6 +75,12 @@
 				<color rgba="0.7 0.7 1.0 0.7"/>
 			</material>
 		</visual>
+        <!-- Lowerleg LR inertial -->
+        <inertial>
+            <origin xyz="0 0 -0.06" rpy="0 0 0"/>
+            <mass value="0.04"/>
+            <inertia ixx="6.102000e-5" ixy="0" ixz="0" iyy="6.483333e-5" iyz="0" izz="4.353333e-6"/>
+        </inertial>
 	</link>
     <link name="lf_foot_link">
 		<visual>
@@ -78,7 +100,6 @@
 
 
     <!-- ***** Front Right ***** -->
-    <link name="rf_hip_debug_link"/>
     <link name="rf_hip_link">
 		<visual>
 			<geometry>
@@ -88,6 +109,12 @@
 				<color rgba="1.0 0.7 0.7 0.7"/>
 			</material>
 		</visual>
+        <!-- Hip R inertial -->
+        <inertial>
+            <origin xyz="0.008 -0.009 -0.012" rpy="0 0 0"/>
+            <mass value="0.19"/>
+            <inertia ixx="1.030117e-4" ixy="0" ixz="0" iyy="1.254792e-4" iyz="0" izz="1.326992e-4"/>
+        </inertial>
 	</link>
     <link name="rf_upper_leg_link">
 		<visual>
@@ -98,6 +125,12 @@
 				<color rgba="1.0 1.0 0.7 0.7"/>
 			</material>
 		</visual>
+        <!-- Upperleg LR inertial -->
+        <inertial>
+            <origin xyz="0 0 -0.052" rpy="0 0 0"/>
+            <mass value="0.035"/>
+            <inertia ixx="4.952792e-5" ixy="0" ixz="0" iyy="5.111458e-5" iyz="0" izz="2.059167e-6"/>
+        </inertial>
 	</link>
     <link name="rf_lower_leg_link">
 		<visual>
@@ -108,6 +141,12 @@
 				<color rgba="0.7 0.7 1.0 0.7"/>
 			</material>
 		</visual>
+        <!-- Lowerleg LR inertial -->
+        <inertial>
+            <origin xyz="0 0 -0.06" rpy="0 0 0"/>
+            <mass value="0.04"/>
+            <inertia ixx="6.102000e-5" ixy="0" ixz="0" iyy="6.483333e-5" iyz="0" izz="4.353333e-6"/>
+        </inertial>
 	</link>
     <link name="rf_foot_link">
 		<visual>
@@ -127,7 +166,6 @@
 
 
     <!-- ***** Back Left ***** -->
-    <link name="lh_hip_debug_link"/>
     <link name="lh_hip_link">
 		<visual>
 			<geometry>
@@ -137,6 +175,12 @@
 				<color rgba="1.0 0.7 0.7 0.7"/>
 			</material>
 		</visual>
+        <!-- Hip L inertial -->
+        <inertial>
+            <origin xyz="0.008 0.009 -0.012" rpy="0 0 0"/>
+            <mass value="0.19"/>
+            <inertia ixx="1.030117e-4" ixy="0" ixz="0" iyy="1.254792e-4" iyz="0" izz="1.326992e-4"/>
+        </inertial>
 	</link>
     <link name="lh_upper_leg_link">
 		<visual>
@@ -147,6 +191,12 @@
 				<color rgba="1.0 1.0 0.7 0.7"/>
 			</material>
 		</visual>
+        <!-- Upperleg LR inertial -->
+        <inertial>
+            <origin xyz="0 0 -0.052" rpy="0 0 0"/>
+            <mass value="0.035"/>
+            <inertia ixx="4.952792e-5" ixy="0" ixz="0" iyy="5.111458e-5" iyz="0" izz="2.059167e-6"/>
+        </inertial>
 	</link>
     <link name="lh_lower_leg_link">
 		<visual>
@@ -157,6 +207,12 @@
 				<color rgba="0.7 0.7 1.0 0.7"/>
 			</material>
 		</visual>
+        <!-- Lowerleg LR inertial -->
+        <inertial>
+            <origin xyz="0 0 -0.06" rpy="0 0 0"/>
+            <mass value="0.04"/>
+            <inertia ixx="6.102000e-5" ixy="0" ixz="0" iyy="6.483333e-5" iyz="0" izz="4.353333e-6"/>
+        </inertial>
 	</link>
     <link name="lh_foot_link">
 		<visual>
@@ -176,7 +232,6 @@
 
 
     <!-- ***** Back Right ***** -->
-    <link name="rh_hip_debug_link"/>
     <link name="rh_hip_link">
 		<visual>
 			<geometry>
@@ -186,6 +241,12 @@
 				<color rgba="1.0 0.7 0.7 0.7"/>
 			</material>
 		</visual>
+        <!-- Hip R inertial -->
+        <inertial>
+            <origin xyz="0.008 -0.009 -0.012" rpy="0 0 0"/>
+            <mass value="0.19"/>
+            <inertia ixx="1.030117e-4" ixy="0" ixz="0" iyy="1.254792e-4" iyz="0" izz="1.326992e-4"/>
+        </inertial>
 	</link>
     <link name="rh_upper_leg_link">
 		<visual>
@@ -196,6 +257,12 @@
 				<color rgba="1.0 1.0 0.7 0.7"/>
 			</material>
 		</visual>
+        <!-- Upperleg LR inertial -->
+        <inertial>
+            <origin xyz="0 0 -0.052" rpy="0 0 0"/>
+            <mass value="0.035"/>
+            <inertia ixx="4.952792e-5" ixy="0" ixz="0" iyy="5.111458e-5" iyz="0" izz="2.059167e-6"/>
+        </inertial>
 	</link>
     <link name="rh_lower_leg_link">
 		<visual>
@@ -206,6 +273,12 @@
 				<color rgba="0.7 0.7 1.0 0.7"/>
 			</material>
 		</visual>
+        <!-- Lowerleg LR inertial -->
+        <inertial>
+            <origin xyz="0 0 -0.06" rpy="0 0 0"/>
+            <mass value="0.04"/>
+            <inertia ixx="6.102000e-5" ixy="0" ixz="0" iyy="6.483333e-5" iyz="0" izz="4.353333e-6"/>
+        </inertial>
 	</link>
     <link name="rh_foot_link">
 		<visual>
@@ -225,11 +298,6 @@
 
 
 
-    <joint name="lf_debug_joint" type="fixed">
-        <parent link="base_link"/>
-        <child link="lf_hip_debug_link"/>
-        <origin rpy="0 0 0" xyz="0.1 0.045 0"/>
-    </joint>
     <joint name="lf_hip_joint" type="revolute">
         <axis xyz="1 0 0"/>
         <limit effort="25" lower="-3.14159265359" upper="3.14159265359" velocity="1.5"/>
@@ -257,11 +325,6 @@
         <origin rpy="0 0 0" xyz="0.0 0.0 -0.12"/>
     </joint>
 
-    <joint name="rf_debug_joint" type="fixed">
-        <parent link="base_link"/>
-        <child link="rf_hip_debug_link"/>
-        <origin rpy="0 0 0" xyz="0.1 -0.045 0"/>
-    </joint>
     <joint name="rf_hip_joint" type="revolute">
         <axis xyz="1 0 0"/>
         <limit effort="25" lower="-3.14159265359" upper="3.14159265359" velocity="1.5"/>
@@ -289,11 +352,6 @@
         <origin rpy="0 0 0" xyz="0.0 0.0 -0.12"/>
     </joint>
 
-    <joint name="lh_debug_joint" type="fixed">
-        <parent link="base_link"/>
-        <child link="lh_hip_debug_link"/>
-        <origin rpy="0 0 0" xyz="-0.1 0.045 0"/>
-    </joint>
     <joint name="lh_hip_joint" type="revolute">
         <axis xyz="1 0 0"/>
         <limit effort="25" lower="-3.14159265359" upper="3.14159265359" velocity="1.5"/>
@@ -321,11 +379,6 @@
         <origin rpy="0 0 0" xyz="0.0 0.0 -0.12"/>
     </joint>
 
-    <joint name="rh_debug_joint" type="fixed">
-        <parent link="base_link"/>
-        <child link="rh_hip_debug_link"/>
-        <origin rpy="0 0 0" xyz="-0.1 -0.045 0"/>
-    </joint>
     <joint name="rh_hip_joint" type="revolute">
         <axis xyz="1 0 0"/>
         <limit effort="25" lower="-3.14159265359" upper="3.14159265359" velocity="1.5"/>
